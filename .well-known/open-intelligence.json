@@ -1,0 +1,16 @@
+{
+  "protocol": "oiw/0.1",
+  "name": "Open Intelligence Web",
+  "description": "An open interoperability and discovery network for AI models, agents, tools, applications and user-controlled data services.",
+  "registry": "https://open-intelligence-web.vercel.app/api/registry",
+  "manifestSchema": "https://open-intelligence-web.vercel.app/protocol/manifest-v0.1.json",
+  "documentation": "https://open-intelligence-web.vercel.app/README.md",
+  "principles": [
+    "open-models-and-research",
+    "free-foundational-education",
+    "accessible-development-tools",
+    "open-agent-standards",
+    "cross-platform-interoperability",
+    "user-controlled-data-and-memory"
+  ]
+}
