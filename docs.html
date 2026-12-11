@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Open Intelligence Web project documentation, architecture, prototype status and development roadmap.">
+<title>Documentation — Open Intelligence Web</title>
+<style>
+:root{color-scheme:dark;--bg:#080d16;--panel:#101a29;--line:#26364d;--text:#edf4ff;--muted:#9fb0c8;--cyan:#69d8e7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:880px;margin:auto;padding:44px 24px 80px}a{color:var(--cyan)}h1,h2{line-height:1.2;letter-spacing:-.03em}h1{font-size:42px}h2{font-size:25px;margin-top:38px}p,li{color:var(--muted)}code{background:#152238;padding:2px 6px;border-radius:5px;color:#d9edff}.meta{color:var(--cyan);font-size:12px;letter-spacing:.12em;text-transform:uppercase}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:22px 0}.back{display:inline-block;margin-bottom:18px}
+</style>
+</head>
+<body><main>
+<a class="back" href="/">← Open Intelligence Web</a>
+<div class="meta">Project documentation · Protocol oiw/0.1</div>
+<h1>Open Intelligence Web</h1>
+<p>Open discovery and interoperability infrastructure for AI models, agents, tools, applications and user-controlled data services.</p>
+<div class="panel"><strong>Live prototype:</strong> <a href="https://open-intelligence-web.vercel.app/">open-intelligence-web.vercel.app</a><br><strong>Source:</strong> <a href="https://github.com/David68812/open-intelligence-web">GitHub repository</a></div>
+<h2>1. Mission</h2>
+<p>OIW explores an open network through which independently operated AI models, agents, tools and applications can be discovered and described using portable, machine-readable interfaces. Its longer-term direction includes interoperable identity and trust, user-controlled personal data, and an open developer and application ecosystem.</p>
+<p>OIW is infrastructure research and an early prototype. It is not a model provider, chatbot, or claim that all AI systems are already interoperable.</p>
+<h2>2. Foundational principles</h2>
+<ol>
+<li>Open models and research.</li><li>Free foundational AI education.</li><li>Accessible development tools.</li><li>Open agent standards.</li><li>Cross-platform interoperability.</li><li>Personal data ownership and control.</li>
+</ol>
+<h2>3. Architecture direction</h2>
+<ul><li><strong>Discovery:</strong> registries, search, manifests and machine-readable metadata.</li><li><strong>Interoperability:</strong> protocols, schemas, adapters and conformance tests.</li><li><strong>Identity and trust:</strong> publisher identity, verification, signatures and reputation.</li><li><strong>Personal data:</strong> portability, consent and user-controlled knowledge and memory.</li><li><strong>Intelligence:</strong> models, agents and workflow capabilities.</li><li><strong>Developer ecosystem:</strong> SDKs, documentation and testing tools.</li><li><strong>Application ecosystem:</strong> independently operated products and services.</li><li><strong>Governance:</strong> open participation and transparent standards development.</li></ul>
+<h2>4. Current prototype</h2>
+<ul><li>Public landing page and searchable service directory.</li><li><a href="/api/registry">Registry API</a> and <a href="/api/health">health endpoint</a>.</li><li><a href="/protocol/manifest-v0.1.json">Draft service-manifest schema</a>.</li><li><a href="/.well-known/open-intelligence.json">Machine discovery document</a>.</li><li>Community registration flow intended to hold submissions for review before publication.</li></ul>
+<h2>5. Status and limitations</h2>
+<p>The initial directory records are illustrative reference patterns, not verified live integrations. A registry entry does not prove that a publisher, endpoint, capability or security claim has been independently verified. Publisher verification, review governance and signed manifests remain development requirements.</p>
+<p>The prototype does not claim to provide a general agent execution environment, universal identity system, personal-data vault or cross-platform authentication system.</p>
+<h2>6. Standards strategy</h2>
+<p>OIW will evaluate and test existing standards rather than blindly replace or adopt them. Relevant work includes MCP, A2A, OpenAPI, JSON Schema, OAuth 2.0/OIDC, W3C decentralized identity specifications and Solid. Compatibility must be demonstrated through implementations and conformance tests.</p>
+<h2>7. Development roadmap</h2>
+<ol><li>Stabilize the source repository, manifest and discovery contract.</li><li>Test registration, validation, persistence, review and publication end to end.</li><li>Add publisher verification, signed manifests, abuse controls and auditability.</li><li>Improve discovery with search, pagination and capability queries.</li><li>Build interoperability adapters and developer tooling.</li><li>Develop identity, consent and user-controlled data components with privacy and security reviews.</li></ol>
+<h2>8. Development principles</h2>
+<p>Open foundations; modular architecture; interoperability over lock-in; evidence before claims; privacy and security by design; global accessibility; and free or low-cost access to foundational developer learning and experimentation.</p>
+<p><a href="/">Return to the live prototype</a></p>
+</main></body></html>
