@@ -1,0 +1,56 @@
+{
+  "protocol": "oiw/0.1",
+  "registryVersion": "0.1.0",
+  "count": 4,
+  "entries": [
+    {
+      "id": "oiw.ref.open-models",
+      "kind": "model",
+      "name": "Open model ecosystem",
+      "description": "Reference category for openly published language and multimodal models.",
+      "capabilities": [
+        "text",
+        "reasoning",
+        "multimodal"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "oiw.ref.research-agent",
+      "kind": "agent",
+      "name": "Research agent pattern",
+      "description": "Example profile for evidence gathering, source checking and synthesis.",
+      "capabilities": [
+        "research",
+        "citations",
+        "summarization"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "oiw.ref.tool-interface",
+      "kind": "tool",
+      "name": "Tool interface pattern",
+      "description": "Reference tool endpoint pattern for documented capabilities and permission boundaries.",
+      "capabilities": [
+        "tools",
+        "schemas",
+        "permissions"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "oiw.ref.personal-data",
+      "kind": "app",
+      "name": "Personal data space",
+      "description": "Reference application for portable identity, preferences and user-controlled memory.",
+      "capabilities": [
+        "identity",
+        "data-portability",
+        "user-control"
+      ],
+      "status": "reference"
+    }
+  ],
+  "policy": "Reference entries are illustrative. Community submissions remain pending review until independently verified."
+}
