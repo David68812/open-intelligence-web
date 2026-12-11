@@ -39,6 +39,10 @@ No general agent execution environment, universal identity system, personal-data
 - `protocol/manifest-v0.1.json` — draft service-manifest JSON Schema.
 - `.well-known/open-intelligence.json` — machine-readable discovery metadata.
 
+## Architecture
+
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the layered system model, core objects, registry lifecycle, federation, trust, security, interoperability strategy and phased implementation plan.
+
 ## Development direction
 
 1. Preserve a stable, versioned manifest and discovery contract.
