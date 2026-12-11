@@ -3,11 +3,13 @@
 Open discovery and interoperability infrastructure for the AI ecosystem.
 
 **Live prototype:** https://open-intelligence-web.vercel.app  
+**Documentation:** https://open-intelligence-web.vercel.app/docs.html  
+**Source repository:** https://github.com/David68812/open-intelligence-web  
 **Protocol identifier:** `oiw/0.1`
 
 ## Mission
 
-Build an open network through which AI models, agents, tools and applications can be discovered and described using portable, machine-readable interfaces. The long-term direction includes interoperable identity and trust, user-controlled personal data, and an open developer and application ecosystem.
+Build an open network through which independently operated AI models, agents, tools and applications can be discovered and described using portable, machine-readable interfaces. The long-term direction includes interoperable identity and trust, user-controlled personal data, and an open developer and application ecosystem.
 
 OIW is infrastructure research and an early prototype. It is not a model provider, chatbot, or claim that all AI systems are already interoperable.
 
@@ -18,20 +20,22 @@ OIW is infrastructure research and an early prototype. It is not a model provide
 - Health endpoint: [GET /api/health](https://open-intelligence-web.vercel.app/api/health).
 - Draft service-manifest schema: [manifest-v0.1.json](protocol/manifest-v0.1.json).
 - Machine discovery document: [.well-known/open-intelligence.json](.well-known/open-intelligence.json).
-- Community registration flow intended to hold submissions for review before publication.
+- Project documentation: [docs.html](https://open-intelligence-web.vercel.app/docs.html).
+- Community registration flow designed to hold submissions for review before publication.
 
 ## Important status distinctions
 
-The four initial directory records are illustrative reference patterns, not verified live integrations. A registry entry is not proof that a publisher, endpoint, capability, or security claim has been independently verified. Submission review and publisher verification remain necessary.
+The four initial directory records are illustrative reference patterns, not verified live integrations. A registry entry is not proof that a publisher, endpoint, capability, or security claim has been independently verified. Publisher verification, review governance and signed manifests remain development requirements.
 
 No general agent execution environment, universal identity system, personal-data vault, or cross-platform authentication system is claimed as implemented.
 
 ## Repository layout
 
 - `index.html` — prototype website.
+- `docs.html` — project documentation page.
 - `api/health.js` — health endpoint.
-- `api/registry.js` — registry endpoint and submission handling.
-- `registry.json` — initial registry data.
+- `api/registry.js` — registry endpoint and pending submission handler.
+- `registry.json` — initial illustrative registry data.
 - `protocol/manifest-v0.1.json` — draft service-manifest JSON Schema.
 - `.well-known/open-intelligence.json` — machine-readable discovery metadata.
 
@@ -52,4 +56,4 @@ Open foundations; modular architecture; interoperability over lock-in; evidence 
 
 ## Status
 
-This repository is being populated from the deployed prototype. Verify each feature and integration before treating it as production-ready. See the live endpoints above for the currently deployed behavior.
+The repository now contains the homepage, documentation, registry API, health endpoint, discovery document, manifest schema and initial registry data. The live production deployment must be updated from this source and its POST/pending-review lifecycle must be tested before that workflow is described as verified.
