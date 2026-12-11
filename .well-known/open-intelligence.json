@@ -4,7 +4,7 @@
   "description": "An open interoperability and discovery network for AI models, agents, tools, applications and user-controlled data services.",
   "registry": "https://open-intelligence-web.vercel.app/api/registry",
   "manifestSchema": "https://open-intelligence-web.vercel.app/protocol/manifest-v0.1.json",
-  "documentation": "https://open-intelligence-web.vercel.app/README.md",
+  "documentation": "https://open-intelligence-web.vercel.app/docs.html",
   "principles": [
     "open-models-and-research",
     "free-foundational-education",
