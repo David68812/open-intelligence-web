@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://open-intelligence-web.vercel.app/protocol/manifest-v0.1.json",
+  "title": "Open Intelligence Web Service Manifest",
+  "description": "A portable, declarative description of an independently operated model, agent, tool, or application.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "protocol",
+    "id",
+    "kind",
+    "name",
+    "description",
+    "publisher",
+    "endpoint",
+    "capabilities"
+  ],
+  "properties": {
+    "protocol": {
+      "const": "oiw/0.1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]{2,127}$"
+    },
+    "kind": {
+      "enum": [
+        "model",
+        "agent",
+        "tool",
+        "app"
+      ]
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 100
+    },
+    "description": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 1000
+    },
+    "publisher": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "url"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 100
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      }
+    },
+    "endpoint": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "capabilities": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 30,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9._-]{0,63}$"
+      }
+    },
+    "authentication": {
+      "enum": [
+        "none",
+        "api-key",
+        "oauth2",
+        "openid-connect",
+        "custom"
+      ]
+    },
+    "standards": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 80
+      },
+      "maxItems": 20
+    },
+    "documentation": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "sourceCode": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "license": {
+      "type": "string",
+      "maxLength": 100
+    },
+    "dataPolicy": {
+      "type": "string",
+      "maxLength": 1000
+    }
+  }
+}
